@@ -1,6 +1,7 @@
 # Pancha — fleuriste en ligne
 
-Projet Laravel de L3 Informatique (Université de Guyane, 2026/2027) : boutique en ligne de bouquets, plantes et fleurs tropicales.
+Boutique en ligne pour un Fleuriste : boutique en ligne de bouquets, plantes et fleurs tropicales.
+Projet Laravel de L3 Informatique (Université de Guyane, 2026/2027)
 
 ![Page d'accueil](docs/captures/accueil.png)
 
